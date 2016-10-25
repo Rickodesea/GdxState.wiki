@@ -18,6 +18,7 @@ dependencies{
 ##Running & Distributing of Desktop project
 
 Even thought it is possible to run the desktop project with Eclipse, it is recommended to use gradle.
+
 1. Open a terminal in the root folder.  This is the folder that contains the file gradlew.
 2. To run your project type: ./gradlew desktop:run
 3. To distribute your project you need the jar file gradle creates in desktop/build/libs.  First type: ./gradlew desktop:dist
